@@ -1,0 +1,31 @@
+name: Propose a list
+description: Submit a new community list for review
+title: "[LIST] "
+labels: ["proposed-list"]
+body:
+  - type: input
+    id: list-name
+    attributes:
+      label: List name
+      placeholder: e.g. "Politics France"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: What does this list filter?
+    validations:
+      required: true
+  - type: input
+    id: json-file
+    attributes:
+      label: JSON file
+      description: Attach your exported .json file to this issue (drag and drop below)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      placeholder: Any context about the list content

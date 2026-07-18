@@ -1,0 +1,8 @@
+[
+  { "value": "to the moon", "type": "keyword", "match": "string" },
+  { "value": "NFT", "type": "keyword", "match": "exact" },
+  { "value": "airdrop", "type": "keyword", "match": "exact" },
+  { "value": "shitcoin", "type": "keyword", "match": "string" },
+  { "value": "WAGMI", "type": "keyword", "match": "exact" },
+  { "value": "🚀🌙", "type": "keyword", "match": "string" }
+]
